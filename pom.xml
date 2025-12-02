@@ -27,6 +27,13 @@
 
 
     <dependencies>
+
+        <dependency>
+            <groupId>org.easetech</groupId>
+            <artifactId>easytest-core</artifactId>
+            <version>1.4.0</version>
+        </dependency>
+
         <dependency>
             <groupId>com.saucelabs</groupId>
             <artifactId>saucebindings-junit4</artifactId>
